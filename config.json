@@ -12,6 +12,24 @@
       "changeable": 1
     },
     {
+      "key": "豆瓣",
+      "name": "豆瓣 • 首页",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "jar": "./jar/aidaox-20260905-170225.jar"
+    },
+    {
+      "key": "csp_douban",
+      "name": "🌕┃豆瓣┃热播",
+      "type": 3,
+      "api": "csp_DouDou",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
+    },
+    {
       "key": "dr_荐片",
       "name": "⏳┃荐片┃Js",
       "type": 3,
@@ -3802,14 +3820,6 @@
       "jar": "./jar/344325_spider.jar"
     },
     {
-      "key": "豆瓣",
-      "name": "豆瓣 • 首页",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "jar": "./jar/aidaox-20260905-170225.jar"
-    },
-    {
       "key": "贝乐虎",
       "name": "贝乐虎 • 儿童",
       "type": 3,
@@ -4150,16 +4160,6 @@
         "type": "list"
       },
       "jar": "./jar/lem07042.jar"
-    },
-    {
-      "key": "csp_douban",
-      "name": "🌕┃豆瓣┃热播",
-      "type": 3,
-      "api": "csp_DouDou",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
       "key": "永夜",

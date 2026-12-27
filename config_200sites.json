@@ -12,6 +12,24 @@
       "changeable": 1
     },
     {
+      "key": "豆瓣",
+      "name": "豆瓣 • 首页",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "jar": "./jar/aidaox-20260905-170225.jar"
+    },
+    {
+      "key": "csp_douban",
+      "name": "🌕┃豆瓣┃热播",
+      "type": 3,
+      "api": "csp_DouDou",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
+    },
+    {
       "key": "dr_荐片",
       "name": "⏳┃荐片┃Js",
       "type": 3,
@@ -2628,28 +2646,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "jar": "./jar/df7558_spider.jar"
-    },
-    {
-      "key": "cy_kankanya",
-      "name": "初忆┃看看鸭",
-      "type": 3,
-      "api": "csp_KanKanYa",
-      "group": "影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "./jar/ctyl.jar"
-    },
-    {
-      "key": "cy_miaokan4k",
-      "name": "初忆┃秒看4K",
-      "type": 3,
-      "api": "csp_MiaoKan4K",
-      "group": "4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "./jar/ctyl.jar"
     }
   ],
   "parses": [
