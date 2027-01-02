@@ -17,17 +17,9 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
+      "filterable": 1,
+      "ext": "./ext/douban.json",
       "jar": "./jar/aidaox-20260905-170225.jar"
-    },
-    {
-      "key": "csp_douban",
-      "name": "🌕┃豆瓣┃热播",
-      "type": 3,
-      "api": "csp_DouDou",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
       "key": "dr_荐片",
@@ -5518,15 +5510,6 @@
       "changeable": 1,
       "ext": "rfOX1voDIQhH8epBwpmIsuSluiuZl4+/lm1iJsy3HwNWMxpf9CY77fshI+kByoxy7DyPatUZ1jk0ty1p",
       "jar": "./jar/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
-    },
-    {
-      "key": "豆瓣预告",
-      "name": "🐼┃豆瓣┃预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "playerType": 2,
-      "searchable": 0,
-      "jar": "./jar/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     },
     {
       "key": "Anime1",

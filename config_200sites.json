@@ -17,17 +17,9 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
+      "filterable": 1,
+      "ext": "./ext/douban.json",
       "jar": "./jar/aidaox-20260905-170225.jar"
-    },
-    {
-      "key": "csp_douban",
-      "name": "🌕┃豆瓣┃热播",
-      "type": 3,
-      "api": "csp_DouDou",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
       "key": "dr_荐片",
@@ -2646,6 +2638,17 @@
       "quickSearch": 1,
       "filterable": 0,
       "jar": "./jar/df7558_spider.jar"
+    },
+    {
+      "key": "cy_kankanya",
+      "name": "初忆┃看看鸭",
+      "type": 3,
+      "api": "csp_KanKanYa",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "./jar/ctyl.jar"
     }
   ],
   "parses": [

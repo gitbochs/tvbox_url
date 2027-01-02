@@ -17,17 +17,9 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
+      "filterable": 1,
+      "ext": "./ext/douban.json",
       "jar": "./jar/aidaox-20260905-170225.jar"
-    },
-    {
-      "key": "csp_douban",
-      "name": "🌕┃豆瓣┃热播",
-      "type": 3,
-      "api": "csp_DouDou",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "jar": "./jar/3d1616_fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
       "key": "dr_荐片",
@@ -621,6 +613,16 @@
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
     }
   ],
   "parses": [
